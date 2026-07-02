@@ -12,7 +12,7 @@ Install
 Dependency data
 ===========
 The dependency data can be downloaded from FTP link: `ftp://download.big.ac.cn/baoym_group/zhaowei/reference.tar.gz` and should be placed in the <reference_path> folder.
-
+The RNA editing information is provided separately at `ftp://download.big.ac.cn/baoym_group/zhaowei/REDIportal_3.0.zip`; users should decompress the archive and place the extracted files in the <reference_path> folder.
 
 Usage
 ===========
