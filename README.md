@@ -1,7 +1,7 @@
 scMutEx: Joint analysis of expression and variation in single-cell transcriptomic data
 ===========
 
-<img src="Demo/Results/scVar_1118_02.png" alt="overall" width="600" height="600">
+<img src="Demo/Results/Fig1_01.png" alt="overall" width="600" height="600">
 
 
 Install
